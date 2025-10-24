@@ -1399,6 +1399,11 @@ Error CommissionerApp::CommandDiagGetQuery(const std::string &aAddr, uint64_t aD
     return error;
 }
 
+Error CommissionerApp::CommandDiagGetQuery(uint16_t aPeerAloc16, uint64_t aDiagDataFlags)
+{
+    return mCommissioner->CommandDiagGetQuery(aPeerAloc16, aDiagDataFlags);
+}
+
 void CommissionerApp::OnDiagGetAnswerMessage(const std::string &aPeerAddr, const NetDiagData &aDiagAnsMsg)
 {
     Address addr;
